@@ -1,71 +1,66 @@
 <div align="center">
 
-<!-- Bannière animée -->
-<img src="banner.svg" alt="Farida Garane — Développeuse" width="850"/>
+<!-- En-tête profil -->
+<table>
+  <tr>
+    <td valign="middle">
+      <a href="https://github.com/farida-garane">
+        <img height="110" src="https://avatars.githubusercontent.com/u/245707446?v=4" alt="Avatar"/>
+      </a>
+    </td>
+    <td valign="middle">
+      <big><b>Farida Anne Kevine GARANE</b></big><br>
+      <sub>Développeuse · Informatique · Nouvelles technologies</sub><br>
+      <sub>📍 Burkina Faso 🇧🇫</sub>
+    </td>
+  </tr>
+</table>
 
 <br/>
 
 <!-- Typing -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=475569&center=true&vCenter=true&width=650&lines=Bonjour%2C+moi+c%27est+Farida+Garane+%F0%9F%91%8B;Bienvenue+sur+mon+profil+GitHub+%E2%9C%A8" alt="Animation de bienvenue" />
-
-<p>
-  <b>Informatique • Développement logiciel • Nouvelles Technologies</b><br>
-  📍 <i>Burkina Faso 🇧🇫</i>
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=7DD3FC&center=true&vCenter=true&width=650&lines=Bonjour%2C+moi+c%27est+Farida+Garane+%F0%9F%91%8B;Bienvenue+sur+mon+profil+GitHub+%E2%9C%A8" alt="Animation de bienvenue" />
 
 <br/>
 
-<!-- Profil -->
-<a href="https://github.com/farida-garane">
-  <img height="160" src="https://avatars.githubusercontent.com/u/245707446?v=4" alt="Avatar"/>
+<!-- Contacts -->
+<a href="https://www.linkedin.com/in/farida-garane" target="_blank">
+  <img height="28" src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="mailto:garanefaridaannekevine@gmail.com">
+  <img height="28" src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
+<a href="https://farida-garane.vercel.app/" target="_blank">
+  <img height="28" src="https://img.shields.io/badge/PORTFOLIO-38BDF8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
 </a>
 
-<p><b>💌 Contactez-moi :</b></p>
-<p>
-  <a href="mailto:garanefaridaannekevine@gmail.com">garanefaridaannekevine@gmail.com</a><br>
-  <a href="https://www.linkedin.com/in/farida-garane" target="_blank">linkedin.com/in/farida-garane</a>
-</p>
+<br/><br/>
 
-<a href="https://github.com/farida-garane">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=farida-garane&show_icons=true&theme=graywhite&hide_border=false&bg_color=f1f5f9&border_color=e2e8f0&border_radius=8&count_private=true" alt="GitHub Stats"/>
-</a>
-<a href="https://github.com/farida-garane">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=farida-garane&show_icons=true&theme=graywhite&hide_border=false&bg_color=f1f5f9&border_color=e2e8f0&border_radius=8&show=prs_merged,commits" alt="GitHub Stats"/>
-</a>
-<a href="https://github.com/farida-garane">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=farida-garane&show_icons=true&theme=graywhite&hide_border=false&bg_color=f1f5f9&border_color=e2e8f0&border_radius=8&show=reviews_given" alt="GitHub Stats"/>
-</a>
+## 🛠️ Compétences & Technologies
 
-<a href="https://github.com/farida-garane">
-  <img height="195" src="https://streak-stats.demolab.com?user=farida-garane&theme=default&hide_border=true&background=f1f5f9" alt="GitHub Streak"/>
-</a>
-<a href="https://github.com/farida-garane">
-  <img height="195" src="https://github-readme-stats.vercel.app/api/top-langs/?username=farida-garane&layout=compact&theme=graywhite&hide_border=false&bg_color=f1f5f9&border_color=e2e8f0&border_radius=8" alt="Top Langs"/>
-</a>
-<a href="https://github.com/farida-garane">
-  <img height="195" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=farida-garane&theme=github" alt="Most Commit Language"/>
-</a>
-
-<!-- Visiteur -->
-<img src="https://komarev.com/ghpvc/?username=farida-garane&label=Visiteurs&color=475569&style=for-the-badge" alt="Visitors"/>
-
-<!-- Technos -->
 <p>
   <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,python,nodejs,django,flutter,mysql,mongodb,postgres,docker,git,github,vscode&perline=8" alt="Technologies"/>
 </p>
 
-<!-- Devis -->
-<p>
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=default" alt="Quote"/>
-</p>
+<br/>
 
-<p>
-  <a href="https://www.linkedin.com/in/farida-garane" target="_blank">
-    <img height="28" src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:garanefaridaannekevine@gmail.com">
-    <img height="28" src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-</p>
+## 📈 Mon activité sur GitHub
+
+<p><sub>Ma régularité, mes langages favoris et mes commits — en un coup d'œil.</sub></p>
+
+<a href="https://github.com/farida-garane">
+  <img height="195" src="https://streak-stats.demolab.com?user=farida-garane&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub Streak"/>
+</a>
+<a href="https://github.com/farida-garane">
+  <img height="195" src="https://github-readme-stats.vercel.app/api/top-langs/?username=farida-garane&layout=compact&theme=tokyonight&hide_border=false&bg_color=0d1117&border_color=30363d&border_radius=8" alt="Top Langs"/>
+</a>
+<a href="https://github.com/farida-garane">
+  <img height="195" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=farida-garane&theme=material-palenight" alt="Most Commit Language"/>
+</a>
+
+<br/>
+
+<!-- Devis -->
+<p><i><sub>« Apprendre chaque jour, construire avec passion. »</sub></i></p>
 
 </div>
