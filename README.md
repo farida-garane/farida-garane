@@ -17,7 +17,7 @@
 
 <!-- Profil -->
 <a href="https://github.com/farida-garane">
-  <img height="160" src="https://github.com/farida-garane.png" alt="Avatar"/>
+  <img height="160" src="https://avatars.githubusercontent.com/u/245707446?v=4" alt="Avatar"/>
 </a>
 
 <p><b>💌 Contactez-moi :</b></p>
@@ -43,11 +43,8 @@
   <img height="195" src="https://github-readme-stats.vercel.app/api/top-langs/?username=farida-garane&layout=compact&theme=graywhite&hide_border=false&bg_color=f1f5f9&border_color=e2e8f0&border_radius=8" alt="Top Langs"/>
 </a>
 <a href="https://github.com/farida-garane">
-  <img height="195" src="https://github-profile-trophy.vercel.app/?username=farida-garane&theme=flat&hide_border=true&no-frame=true&column=6" alt="Trophies"/>
+  <img height="195" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=farida-garane&theme=github" alt="Most Commit Language"/>
 </a>
-
-<!-- Snake de contributions -->
-<img src="https://github-contributions-api.jogruber.de/v4?username=farida-garane&theme=github" alt="Contribution Snake"/>
 
 <!-- Visiteur -->
 <img src="https://komarev.com/ghpvc/?username=farida-garane&label=Visiteurs&color=475569&style=for-the-badge" alt="Visitors"/>
