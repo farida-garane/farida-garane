@@ -19,7 +19,7 @@
 <br/>
 
 <!-- Typing -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=7DD3FC&center=true&vCenter=true&width=650&lines=Bonjour%2C+moi+c%27est+Farida+Garane+%F0%9F%91%8B;Bienvenue+sur+mon+profil+GitHub+%E2%9C%A8" alt="Animation de bienvenue" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=7DD3FC&center=true&vCenter=true&width=650&lines=Farida+Anne+Kevine+GARANE+%F0%9F%91%8B%3BInformatique+%E2%80%A2+D%C3%A9veloppement+logiciel+%E2%9C%A8%3BToujours+en+apprentissage+%F0%9F%8C%B1" alt="Animation de bienvenue" />
 
 <br/>
 
@@ -44,9 +44,17 @@
 
 <br/>
 
+## ✨ À propos
+
+<p align="center">
+  <img src="terminal.svg" alt="À propos" width="720"/>
+</p>
+
+<br/>
+
 ## 📈 Mon activité sur GitHub
 
-<p><sub>Ma régularité, mes langages favoris et mes commits — en un coup d'œil.</sub></p>
+<p><sub>Mes langages favoris et mes commits </sub></p>
 
 <a href="https://github.com/farida-garane">
   <img height="195" src="https://streak-stats.demolab.com?user=farida-garane&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub Streak"/>
