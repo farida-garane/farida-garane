@@ -5,7 +5,7 @@
   <tr>
     <td valign="middle">
       <a href="https://github.com/farida-garane">
-        <img height="110" src="https://avatars.githubusercontent.com/u/245707446?v=4" alt="Avatar"/>
+        <img height="110" src="photo.jpg" alt="Farida Anne Kevine GARANE"/>
       </a>
     </td>
     <td valign="middle">
