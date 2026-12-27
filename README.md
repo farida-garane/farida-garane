@@ -56,11 +56,16 @@
 
 <p><sub>Mes langages favoris et mes commits </sub></p>
 
+<!-- Activité récente (graphe) -->
 <a href="https://github.com/farida-garane">
-  <img height="195" src="https://streak-stats.demolab.com?user=farida-garane&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub Streak"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=farida-garane&theme=tokyo-night&hide_border=true&area=true" alt="Activité GitHub"/>
 </a>
+
+<br/>
+
+<!-- Langages et commits -->
 <a href="https://github.com/farida-garane">
-  <img height="195" src="https://github-readme-stats.vercel.app/api/top-langs/?username=farida-garane&layout=compact&theme=tokyonight&hide_border=false&bg_color=0d1117&border_color=30363d&border_radius=8" alt="Top Langs"/>
+  <img height="195" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=farida-garane&theme=material-palenight" alt="Langages par dépôt"/>
 </a>
 <a href="https://github.com/farida-garane">
   <img height="195" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=farida-garane&theme=material-palenight" alt="Most Commit Language"/>
